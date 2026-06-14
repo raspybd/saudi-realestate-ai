@@ -1,0 +1,5185 @@
+{
+  "yearly_stats": [
+    {
+      "year": 2020,
+      "num_transactions": 153932,
+      "avg_price": 475771.0,
+      "avg_ppsm": 1148.0,
+      "total_value": 73236333072.0
+    },
+    {
+      "year": 2021,
+      "num_transactions": 138025,
+      "avg_price": 579548.0,
+      "avg_ppsm": 1424.0,
+      "total_value": 79992044776.0
+    },
+    {
+      "year": 2022,
+      "num_transactions": 165979,
+      "avg_price": 674122.0,
+      "avg_ppsm": 1679.0,
+      "total_value": 111890160179.0
+    },
+    {
+      "year": 2023,
+      "num_transactions": 116677,
+      "avg_price": 935278.0,
+      "avg_ppsm": 2043.0,
+      "total_value": 109125397604.0
+    },
+    {
+      "year": 2024,
+      "num_transactions": 241697,
+      "avg_price": 744055.0,
+      "avg_ppsm": 2197.0,
+      "total_value": 179835975356.0
+    },
+    {
+      "year": 2025,
+      "num_transactions": 129551,
+      "avg_price": 706628.0,
+      "avg_ppsm": 2081.0,
+      "total_value": 91544364871.0
+    }
+  ],
+  "region_stats": [
+    {
+      "region": "الباحة",
+      "num_transactions": 4502,
+      "avg_price": 233221.0,
+      "avg_ppsm": 486.0,
+      "median_price": 154500.0
+    },
+    {
+      "region": "الجوف",
+      "num_transactions": 13928,
+      "avg_price": 246432.0,
+      "avg_ppsm": 485.0,
+      "median_price": 150000.0
+    },
+    {
+      "region": "الحدود الشمالية",
+      "num_transactions": 8437,
+      "avg_price": 238476.0,
+      "avg_ppsm": 418.0,
+      "median_price": 132000.0
+    },
+    {
+      "region": "الرياض",
+      "num_transactions": 334533,
+      "avg_price": 833188.0,
+      "avg_ppsm": 2248.0,
+      "median_price": 530000.0
+    },
+    {
+      "region": "القصيم",
+      "num_transactions": 76272,
+      "avg_price": 253086.0,
+      "avg_ppsm": 661.0,
+      "median_price": 166950.0
+    },
+    {
+      "region": "تبوك",
+      "num_transactions": 19222,
+      "avg_price": 434073.0,
+      "avg_ppsm": 878.0,
+      "median_price": 300000.0
+    },
+    {
+      "region": "جازان",
+      "num_transactions": 19204,
+      "avg_price": 322883.0,
+      "avg_ppsm": 715.0,
+      "median_price": 250000.0
+    },
+    {
+      "region": "حائل",
+      "num_transactions": 26747,
+      "avg_price": 312104.0,
+      "avg_ppsm": 658.0,
+      "median_price": 200000.0
+    },
+    {
+      "region": "عسير",
+      "num_transactions": 40476,
+      "avg_price": 465560.0,
+      "avg_ppsm": 1030.0,
+      "median_price": 360000.0
+    },
+    {
+      "region": "مكة المكرمة",
+      "num_transactions": 210167,
+      "avg_price": 858970.0,
+      "avg_ppsm": 2361.0,
+      "median_price": 525000.0
+    },
+    {
+      "region": "منطقة الشرقية",
+      "num_transactions": 136363,
+      "avg_price": 638731.0,
+      "avg_ppsm": 1540.0,
+      "median_price": 464657.0
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "num_transactions": 45037,
+      "avg_price": 644595.0,
+      "avg_ppsm": 1677.0,
+      "median_price": 459255.0
+    },
+    {
+      "region": "نجران",
+      "num_transactions": 10973,
+      "avg_price": 246462.0,
+      "avg_ppsm": 423.0,
+      "median_price": 141000.0
+    }
+  ],
+  "region_year_stats": [
+    {
+      "region": "الباحة",
+      "year": 2020,
+      "avg_ppsm": 327.0,
+      "num_transactions": 1054
+    },
+    {
+      "region": "الباحة",
+      "year": 2021,
+      "avg_ppsm": 385.0,
+      "num_transactions": 746
+    },
+    {
+      "region": "الباحة",
+      "year": 2022,
+      "avg_ppsm": 459.0,
+      "num_transactions": 805
+    },
+    {
+      "region": "الباحة",
+      "year": 2023,
+      "avg_ppsm": 600.0,
+      "num_transactions": 476
+    },
+    {
+      "region": "الباحة",
+      "year": 2024,
+      "avg_ppsm": 527.0,
+      "num_transactions": 788
+    },
+    {
+      "region": "الباحة",
+      "year": 2025,
+      "avg_ppsm": 771.0,
+      "num_transactions": 633
+    },
+    {
+      "region": "الجوف",
+      "year": 2020,
+      "avg_ppsm": 436.0,
+      "num_transactions": 4188
+    },
+    {
+      "region": "الجوف",
+      "year": 2021,
+      "avg_ppsm": 402.0,
+      "num_transactions": 2065
+    },
+    {
+      "region": "الجوف",
+      "year": 2022,
+      "avg_ppsm": 386.0,
+      "num_transactions": 2265
+    },
+    {
+      "region": "الجوف",
+      "year": 2023,
+      "avg_ppsm": 485.0,
+      "num_transactions": 1176
+    },
+    {
+      "region": "الجوف",
+      "year": 2024,
+      "avg_ppsm": 422.0,
+      "num_transactions": 2362
+    },
+    {
+      "region": "الجوف",
+      "year": 2025,
+      "avg_ppsm": 883.0,
+      "num_transactions": 1872
+    },
+    {
+      "region": "الحدود الشمالية",
+      "year": 2020,
+      "avg_ppsm": 366.0,
+      "num_transactions": 3486
+    },
+    {
+      "region": "الحدود الشمالية",
+      "year": 2021,
+      "avg_ppsm": 399.0,
+      "num_transactions": 967
+    },
+    {
+      "region": "الحدود الشمالية",
+      "year": 2022,
+      "avg_ppsm": 443.0,
+      "num_transactions": 1144
+    },
+    {
+      "region": "الحدود الشمالية",
+      "year": 2023,
+      "avg_ppsm": 502.0,
+      "num_transactions": 661
+    },
+    {
+      "region": "الحدود الشمالية",
+      "year": 2024,
+      "avg_ppsm": 457.0,
+      "num_transactions": 1060
+    },
+    {
+      "region": "الحدود الشمالية",
+      "year": 2025,
+      "avg_ppsm": 484.0,
+      "num_transactions": 1119
+    },
+    {
+      "region": "الرياض",
+      "year": 2020,
+      "avg_ppsm": 1419.0,
+      "num_transactions": 47437
+    },
+    {
+      "region": "الرياض",
+      "year": 2021,
+      "avg_ppsm": 1789.0,
+      "num_transactions": 52176
+    },
+    {
+      "region": "الرياض",
+      "year": 2022,
+      "avg_ppsm": 2163.0,
+      "num_transactions": 56432
+    },
+    {
+      "region": "الرياض",
+      "year": 2023,
+      "avg_ppsm": 2518.0,
+      "num_transactions": 45450
+    },
+    {
+      "region": "الرياض",
+      "year": 2024,
+      "avg_ppsm": 2689.0,
+      "num_transactions": 97692
+    },
+    {
+      "region": "الرياض",
+      "year": 2025,
+      "avg_ppsm": 2605.0,
+      "num_transactions": 35346
+    },
+    {
+      "region": "القصيم",
+      "year": 2020,
+      "avg_ppsm": 619.0,
+      "num_transactions": 15063
+    },
+    {
+      "region": "القصيم",
+      "year": 2021,
+      "avg_ppsm": 544.0,
+      "num_transactions": 14352
+    },
+    {
+      "region": "القصيم",
+      "year": 2022,
+      "avg_ppsm": 664.0,
+      "num_transactions": 14108
+    },
+    {
+      "region": "القصيم",
+      "year": 2023,
+      "avg_ppsm": 715.0,
+      "num_transactions": 9075
+    },
+    {
+      "region": "القصيم",
+      "year": 2024,
+      "avg_ppsm": 726.0,
+      "num_transactions": 15425
+    },
+    {
+      "region": "القصيم",
+      "year": 2025,
+      "avg_ppsm": 757.0,
+      "num_transactions": 8249
+    },
+    {
+      "region": "تبوك",
+      "year": 2020,
+      "avg_ppsm": 700.0,
+      "num_transactions": 3610
+    },
+    {
+      "region": "تبوك",
+      "year": 2021,
+      "avg_ppsm": 645.0,
+      "num_transactions": 2738
+    },
+    {
+      "region": "تبوك",
+      "year": 2022,
+      "avg_ppsm": 785.0,
+      "num_transactions": 3135
+    },
+    {
+      "region": "تبوك",
+      "year": 2023,
+      "avg_ppsm": 995.0,
+      "num_transactions": 2141
+    },
+    {
+      "region": "تبوك",
+      "year": 2024,
+      "avg_ppsm": 1031.0,
+      "num_transactions": 4255
+    },
+    {
+      "region": "تبوك",
+      "year": 2025,
+      "avg_ppsm": 1077.0,
+      "num_transactions": 3343
+    },
+    {
+      "region": "جازان",
+      "year": 2020,
+      "avg_ppsm": 557.0,
+      "num_transactions": 4156
+    },
+    {
+      "region": "جازان",
+      "year": 2021,
+      "avg_ppsm": 588.0,
+      "num_transactions": 2900
+    },
+    {
+      "region": "جازان",
+      "year": 2022,
+      "avg_ppsm": 704.0,
+      "num_transactions": 3066
+    },
+    {
+      "region": "جازان",
+      "year": 2023,
+      "avg_ppsm": 965.0,
+      "num_transactions": 2307
+    },
+    {
+      "region": "جازان",
+      "year": 2024,
+      "avg_ppsm": 829.0,
+      "num_transactions": 3972
+    },
+    {
+      "region": "جازان",
+      "year": 2025,
+      "avg_ppsm": 729.0,
+      "num_transactions": 2803
+    },
+    {
+      "region": "حائل",
+      "year": 2020,
+      "avg_ppsm": 699.0,
+      "num_transactions": 5410
+    },
+    {
+      "region": "حائل",
+      "year": 2021,
+      "avg_ppsm": 539.0,
+      "num_transactions": 4285
+    },
+    {
+      "region": "حائل",
+      "year": 2022,
+      "avg_ppsm": 625.0,
+      "num_transactions": 4163
+    },
+    {
+      "region": "حائل",
+      "year": 2023,
+      "avg_ppsm": 581.0,
+      "num_transactions": 2789
+    },
+    {
+      "region": "حائل",
+      "year": 2024,
+      "avg_ppsm": 721.0,
+      "num_transactions": 5650
+    },
+    {
+      "region": "حائل",
+      "year": 2025,
+      "avg_ppsm": 720.0,
+      "num_transactions": 4450
+    },
+    {
+      "region": "عسير",
+      "year": 2020,
+      "avg_ppsm": 815.0,
+      "num_transactions": 10426
+    },
+    {
+      "region": "عسير",
+      "year": 2021,
+      "avg_ppsm": 847.0,
+      "num_transactions": 5870
+    },
+    {
+      "region": "عسير",
+      "year": 2022,
+      "avg_ppsm": 988.0,
+      "num_transactions": 6426
+    },
+    {
+      "region": "عسير",
+      "year": 2023,
+      "avg_ppsm": 1139.0,
+      "num_transactions": 4676
+    },
+    {
+      "region": "عسير",
+      "year": 2024,
+      "avg_ppsm": 1188.0,
+      "num_transactions": 7815
+    },
+    {
+      "region": "عسير",
+      "year": 2025,
+      "avg_ppsm": 1383.0,
+      "num_transactions": 5263
+    },
+    {
+      "region": "مكة المكرمة",
+      "year": 2020,
+      "avg_ppsm": 1635.0,
+      "num_transactions": 28095
+    },
+    {
+      "region": "مكة المكرمة",
+      "year": 2021,
+      "avg_ppsm": 1865.0,
+      "num_transactions": 27209
+    },
+    {
+      "region": "مكة المكرمة",
+      "year": 2022,
+      "avg_ppsm": 2093.0,
+      "num_transactions": 40904
+    },
+    {
+      "region": "مكة المكرمة",
+      "year": 2023,
+      "avg_ppsm": 2716.0,
+      "num_transactions": 24823
+    },
+    {
+      "region": "مكة المكرمة",
+      "year": 2024,
+      "avg_ppsm": 2813.0,
+      "num_transactions": 52463
+    },
+    {
+      "region": "مكة المكرمة",
+      "year": 2025,
+      "avg_ppsm": 2696.0,
+      "num_transactions": 36673
+    },
+    {
+      "region": "منطقة الشرقية",
+      "year": 2020,
+      "avg_ppsm": 1081.0,
+      "num_transactions": 21600
+    },
+    {
+      "region": "منطقة الشرقية",
+      "year": 2021,
+      "avg_ppsm": 1317.0,
+      "num_transactions": 17737
+    },
+    {
+      "region": "منطقة الشرقية",
+      "year": 2022,
+      "avg_ppsm": 1439.0,
+      "num_transactions": 23598
+    },
+    {
+      "region": "منطقة الشرقية",
+      "year": 2023,
+      "avg_ppsm": 1645.0,
+      "num_transactions": 17163
+    },
+    {
+      "region": "منطقة الشرقية",
+      "year": 2024,
+      "avg_ppsm": 1753.0,
+      "num_transactions": 36599
+    },
+    {
+      "region": "منطقة الشرقية",
+      "year": 2025,
+      "avg_ppsm": 1877.0,
+      "num_transactions": 19666
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "year": 2020,
+      "avg_ppsm": 1407.0,
+      "num_transactions": 6699
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "year": 2021,
+      "avg_ppsm": 1514.0,
+      "num_transactions": 5547
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "year": 2022,
+      "avg_ppsm": 1460.0,
+      "num_transactions": 7947
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "year": 2023,
+      "avg_ppsm": 1839.0,
+      "num_transactions": 4643
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "year": 2024,
+      "avg_ppsm": 1868.0,
+      "num_transactions": 11565
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "year": 2025,
+      "avg_ppsm": 1846.0,
+      "num_transactions": 8636
+    },
+    {
+      "region": "نجران",
+      "year": 2020,
+      "avg_ppsm": 303.0,
+      "num_transactions": 2708
+    },
+    {
+      "region": "نجران",
+      "year": 2021,
+      "avg_ppsm": 430.0,
+      "num_transactions": 1433
+    },
+    {
+      "region": "نجران",
+      "year": 2022,
+      "avg_ppsm": 432.0,
+      "num_transactions": 1986
+    },
+    {
+      "region": "نجران",
+      "year": 2023,
+      "avg_ppsm": 553.0,
+      "num_transactions": 1297
+    },
+    {
+      "region": "نجران",
+      "year": 2024,
+      "avg_ppsm": 415.0,
+      "num_transactions": 2051
+    },
+    {
+      "region": "نجران",
+      "year": 2025,
+      "avg_ppsm": 522.0,
+      "num_transactions": 1498
+    }
+  ],
+  "property_type_stats": [
+    {
+      "property_type": "تجاري",
+      "year": 2020,
+      "avg_ppsm": 1011.0,
+      "count": 14724
+    },
+    {
+      "property_type": "تجاري",
+      "year": 2021,
+      "avg_ppsm": 1327.0,
+      "count": 14887
+    },
+    {
+      "property_type": "تجاري",
+      "year": 2022,
+      "avg_ppsm": 1500.0,
+      "count": 19602
+    },
+    {
+      "property_type": "تجاري",
+      "year": 2023,
+      "avg_ppsm": 1835.0,
+      "count": 13631
+    },
+    {
+      "property_type": "تجاري",
+      "year": 2024,
+      "avg_ppsm": 2069.0,
+      "count": 17665
+    },
+    {
+      "property_type": "تجاري",
+      "year": 2025,
+      "avg_ppsm": 2363.0,
+      "count": 7001
+    },
+    {
+      "property_type": "زراعي",
+      "year": 2020,
+      "avg_ppsm": 904.0,
+      "count": 194
+    },
+    {
+      "property_type": "زراعي",
+      "year": 2021,
+      "avg_ppsm": 981.0,
+      "count": 150
+    },
+    {
+      "property_type": "زراعي",
+      "year": 2022,
+      "avg_ppsm": 764.0,
+      "count": 180
+    },
+    {
+      "property_type": "زراعي",
+      "year": 2023,
+      "avg_ppsm": 404.0,
+      "count": 706
+    },
+    {
+      "property_type": "زراعي",
+      "year": 2024,
+      "avg_ppsm": 922.0,
+      "count": 242
+    },
+    {
+      "property_type": "زراعي",
+      "year": 2025,
+      "avg_ppsm": 1463.0,
+      "count": 154
+    },
+    {
+      "property_type": "سكني",
+      "year": 2020,
+      "avg_ppsm": 1163.0,
+      "count": 139014
+    },
+    {
+      "property_type": "سكني",
+      "year": 2021,
+      "avg_ppsm": 1436.0,
+      "count": 122988
+    },
+    {
+      "property_type": "سكني",
+      "year": 2022,
+      "avg_ppsm": 1705.0,
+      "count": 146196
+    },
+    {
+      "property_type": "سكني",
+      "year": 2023,
+      "avg_ppsm": 2082.0,
+      "count": 102340
+    },
+    {
+      "property_type": "سكني",
+      "year": 2024,
+      "avg_ppsm": 2208.0,
+      "count": 223790
+    },
+    {
+      "property_type": "سكني",
+      "year": 2025,
+      "avg_ppsm": 2066.0,
+      "count": 122396
+    },
+    {
+      "property_type": "سكني تجاري",
+      "year": 2022,
+      "avg_ppsm": 3300.0,
+      "count": 1
+    }
+  ],
+  "predictions_2026": [
+    {
+      "region": "مكة المكرمة",
+      "property_type": "سكني",
+      "avg_area_sqm": 378.0,
+      "actual_ppsm_2025": 2673.0,
+      "predicted_ppsm_2026": 2300.0,
+      "change_pct": -14.0,
+      "predicted_avg_price_2026": 869421.0
+    },
+    {
+      "region": "مكة المكرمة",
+      "property_type": "تجاري",
+      "avg_area_sqm": 667.0,
+      "actual_ppsm_2025": 3127.0,
+      "predicted_ppsm_2026": 3809.0,
+      "change_pct": 21.8,
+      "predicted_avg_price_2026": 2540532.0
+    },
+    {
+      "region": "الرياض",
+      "property_type": "سكني",
+      "avg_area_sqm": 358.0,
+      "actual_ppsm_2025": 2579.0,
+      "predicted_ppsm_2026": 2251.0,
+      "change_pct": -12.7,
+      "predicted_avg_price_2026": 805956.0
+    },
+    {
+      "region": "الرياض",
+      "property_type": "تجاري",
+      "avg_area_sqm": 625.0,
+      "actual_ppsm_2025": 3169.0,
+      "predicted_ppsm_2026": 3000.0,
+      "change_pct": -5.3,
+      "predicted_avg_price_2026": 1874980.0
+    },
+    {
+      "region": "نجران",
+      "property_type": "سكني",
+      "avg_area_sqm": 704.0,
+      "actual_ppsm_2025": 497.0,
+      "predicted_ppsm_2026": 515.0,
+      "change_pct": 3.8,
+      "predicted_avg_price_2026": 362880.0
+    },
+    {
+      "region": "نجران",
+      "property_type": "تجاري",
+      "avg_area_sqm": 755.0,
+      "actual_ppsm_2025": 980.0,
+      "predicted_ppsm_2026": 1152.0,
+      "change_pct": 17.6,
+      "predicted_avg_price_2026": 869907.0
+    },
+    {
+      "region": "عسير",
+      "property_type": "سكني",
+      "avg_area_sqm": 480.0,
+      "actual_ppsm_2025": 1364.0,
+      "predicted_ppsm_2026": 1387.0,
+      "change_pct": 1.7,
+      "predicted_avg_price_2026": 665610.0
+    },
+    {
+      "region": "عسير",
+      "property_type": "تجاري",
+      "avg_area_sqm": 600.0,
+      "actual_ppsm_2025": 1807.0,
+      "predicted_ppsm_2026": 1703.0,
+      "change_pct": -5.7,
+      "predicted_avg_price_2026": 1022081.0
+    },
+    {
+      "region": "منطقة الشرقية",
+      "property_type": "سكني",
+      "avg_area_sqm": 400.0,
+      "actual_ppsm_2025": 1898.0,
+      "predicted_ppsm_2026": 1784.0,
+      "change_pct": -6.0,
+      "predicted_avg_price_2026": 713499.0
+    },
+    {
+      "region": "منطقة الشرقية",
+      "property_type": "تجاري",
+      "avg_area_sqm": 600.0,
+      "actual_ppsm_2025": 1667.0,
+      "predicted_ppsm_2026": 1685.0,
+      "change_pct": 1.1,
+      "predicted_avg_price_2026": 1011280.0
+    },
+    {
+      "region": "جازان",
+      "property_type": "سكني",
+      "avg_area_sqm": 517.0,
+      "actual_ppsm_2025": 722.0,
+      "predicted_ppsm_2026": 739.0,
+      "change_pct": 2.3,
+      "predicted_avg_price_2026": 382038.0
+    },
+    {
+      "region": "جازان",
+      "property_type": "تجاري",
+      "avg_area_sqm": 640.0,
+      "actual_ppsm_2025": 1038.0,
+      "predicted_ppsm_2026": 1067.0,
+      "change_pct": 2.7,
+      "predicted_avg_price_2026": 682600.0
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "property_type": "سكني",
+      "avg_area_sqm": 400.0,
+      "actual_ppsm_2025": 1818.0,
+      "predicted_ppsm_2026": 1688.0,
+      "change_pct": -7.2,
+      "predicted_avg_price_2026": 674829.0
+    },
+    {
+      "region": "منطقة المدينة المنوره",
+      "property_type": "تجاري",
+      "avg_area_sqm": 621.0,
+      "actual_ppsm_2025": 2335.0,
+      "predicted_ppsm_2026": 2320.0,
+      "change_pct": -0.6,
+      "predicted_avg_price_2026": 1441195.0
+    },
+    {
+      "region": "تبوك",
+      "property_type": "سكني",
+      "avg_area_sqm": 580.0,
+      "actual_ppsm_2025": 1003.0,
+      "predicted_ppsm_2026": 919.0,
+      "change_pct": -8.4,
+      "predicted_avg_price_2026": 532906.0
+    },
+    {
+      "region": "تبوك",
+      "property_type": "تجاري",
+      "avg_area_sqm": 640.0,
+      "actual_ppsm_2025": 1490.0,
+      "predicted_ppsm_2026": 1474.0,
+      "change_pct": -1.1,
+      "predicted_avg_price_2026": 943438.0
+    },
+    {
+      "region": "القصيم",
+      "property_type": "سكني",
+      "avg_area_sqm": 400.0,
+      "actual_ppsm_2025": 750.0,
+      "predicted_ppsm_2026": 687.0,
+      "change_pct": -8.4,
+      "predicted_avg_price_2026": 274982.0
+    },
+    {
+      "region": "القصيم",
+      "property_type": "تجاري",
+      "avg_area_sqm": 561.0,
+      "actual_ppsm_2025": 933.0,
+      "predicted_ppsm_2026": 983.0,
+      "change_pct": 5.4,
+      "predicted_avg_price_2026": 551676.0
+    },
+    {
+      "region": "الباحة",
+      "property_type": "سكني",
+      "avg_area_sqm": 550.0,
+      "actual_ppsm_2025": 753.0,
+      "predicted_ppsm_2026": 718.0,
+      "change_pct": -4.6,
+      "predicted_avg_price_2026": 395061.0
+    },
+    {
+      "region": "الباحة",
+      "property_type": "تجاري",
+      "avg_area_sqm": 526.0,
+      "actual_ppsm_2025": 2391.0,
+      "predicted_ppsm_2026": 2439.0,
+      "change_pct": 2.0,
+      "predicted_avg_price_2026": 1283626.0
+    },
+    {
+      "region": "حائل",
+      "property_type": "سكني",
+      "avg_area_sqm": 486.0,
+      "actual_ppsm_2025": 669.0,
+      "predicted_ppsm_2026": 704.0,
+      "change_pct": 5.2,
+      "predicted_avg_price_2026": 342012.0
+    },
+    {
+      "region": "حائل",
+      "property_type": "تجاري",
+      "avg_area_sqm": 667.0,
+      "actual_ppsm_2025": 1206.0,
+      "predicted_ppsm_2026": 1332.0,
+      "change_pct": 10.4,
+      "predicted_avg_price_2026": 888168.0
+    },
+    {
+      "region": "الجوف",
+      "property_type": "سكني",
+      "avg_area_sqm": 583.0,
+      "actual_ppsm_2025": 882.0,
+      "predicted_ppsm_2026": 815.0,
+      "change_pct": -7.6,
+      "predicted_avg_price_2026": 475176.0
+    },
+    {
+      "region": "الجوف",
+      "property_type": "تجاري",
+      "avg_area_sqm": 600.0,
+      "actual_ppsm_2025": 753.0,
+      "predicted_ppsm_2026": 902.0,
+      "change_pct": 19.8,
+      "predicted_avg_price_2026": 541373.0
+    },
+    {
+      "region": "الحدود الشمالية",
+      "property_type": "سكني",
+      "avg_area_sqm": 630.0,
+      "actual_ppsm_2025": 468.0,
+      "predicted_ppsm_2026": 471.0,
+      "change_pct": 0.7,
+      "predicted_avg_price_2026": 296845.0
+    },
+    {
+      "region": "الحدود الشمالية",
+      "property_type": "تجاري",
+      "avg_area_sqm": 627.0,
+      "actual_ppsm_2025": 757.0,
+      "predicted_ppsm_2026": 910.0,
+      "change_pct": 20.2,
+      "predicted_avg_price_2026": 570752.0
+    }
+  ],
+  "gastat_index": [
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "الباحة",
+      "price_index": 77.126,
+      "annual_change": -0.059794468
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "عسير",
+      "price_index": 85.18,
+      "annual_change": 0.000857744
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "تبوك",
+      "price_index": 97.05,
+      "annual_change": -0.044219027
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "القصيم",
+      "price_index": 78.873,
+      "annual_change": -0.020089452
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "الرياض",
+      "price_index": 75.253,
+      "annual_change": -0.052742218
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.333,
+      "annual_change": 0.005513865
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 85.907,
+      "annual_change": -0.09859081
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "جازان",
+      "price_index": 91.469,
+      "annual_change": -0.013864482
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "المملكة",
+      "price_index": 92.943,
+      "annual_change": -0.052153339
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 80.277,
+      "annual_change": -0.032072537
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 96.98,
+      "annual_change": -0.02818835
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "تبوك",
+      "price_index": 84.09,
+      "annual_change": 0.018371623
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 84.043,
+      "annual_change": -0.021697883
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "القصيم",
+      "price_index": 80.485,
+      "annual_change": 0.002553563
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "جازان",
+      "price_index": 80.513,
+      "annual_change": -0.105778735
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "جازان",
+      "price_index": 91.747,
+      "annual_change": 0.059470882
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 84.883,
+      "annual_change": -0.022535698
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "الرياض",
+      "price_index": 83.061,
+      "annual_change": 0.030086191
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 88.477,
+      "annual_change": -0.098433822
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "القصيم",
+      "price_index": 80.727,
+      "annual_change": 0.035585545
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "تبوك",
+      "price_index": 85.183,
+      "annual_change": -0.101283986
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "حائل",
+      "price_index": 85.493,
+      "annual_change": -0.000163729
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "تبوك",
+      "price_index": 84.404,
+      "annual_change": -0.003906296
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "المملكة",
+      "price_index": 82.616,
+      "annual_change": 0.016249462
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "تبوك",
+      "price_index": 83.649,
+      "annual_change": -0.008945074
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "الرياض",
+      "price_index": 83.258,
+      "annual_change": 0.002371751
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 91.547,
+      "annual_change": 0.089158031
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.591,
+      "annual_change": 0.000723642
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "المملكة",
+      "price_index": 80.11,
+      "annual_change": -0.048122624
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "جازان",
+      "price_index": 93.436,
+      "annual_change": 0.009355083
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 93.777,
+      "annual_change": -0.009087355
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "حائل",
+      "price_index": 85.507,
+      "annual_change": -0.100428182
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "الجوف",
+      "price_index": 82.229,
+      "annual_change": -0.011456806
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "القصيم",
+      "price_index": 80.49,
+      "annual_change": -0.020242718
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 87.067,
+      "annual_change": -0.031372724
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "جازان",
+      "price_index": 99.177,
+      "annual_change": -0.03814373
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.102,
+      "annual_change": 0.010893952
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "الرياض",
+      "price_index": 97.037,
+      "annual_change": -0.04446939
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 79.776,
+      "annual_change": 0.003698951
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "الباحة",
+      "price_index": 88.553,
+      "annual_change": -0.054799492
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "عسير",
+      "price_index": 84.838,
+      "annual_change": -0.001471229
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "تبوك",
+      "price_index": 83.653,
+      "annual_change": -0.007168544
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 88.877,
+      "annual_change": 0.047053002
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "الباحة",
+      "price_index": 79.153,
+      "annual_change": -0.015473214
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "حائل",
+      "price_index": 90.5,
+      "annual_change": 0.029778228
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 92.084,
+      "annual_change": -0.003549323
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "نجران",
+      "price_index": 83.515,
+      "annual_change": -0.011469627
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 87.002,
+      "annual_change": -0.023908092
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "الجوف",
+      "price_index": 81.788,
+      "annual_change": -0.005604931
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "القصيم",
+      "price_index": 81.993,
+      "annual_change": -0.010463432
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 88.763,
+      "annual_change": -0.081670236
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "تبوك",
+      "price_index": 85.572,
+      "annual_change": 0.011644815
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 86.411,
+      "annual_change": 0.009002802
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 89.887,
+      "annual_change": -0.063218451
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 79.312,
+      "annual_change": 0.005769938
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 94.74,
+      "annual_change": -0.032969276
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "عسير",
+      "price_index": 86.107,
+      "annual_change": -0.014263963
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 78.661,
+      "annual_change": -0.020130299
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 80.887,
+      "annual_change": -0.019313773
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 99.793,
+      "annual_change": -0.009990079
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 96.657,
+      "annual_change": 0.002489188
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "المملكة",
+      "price_index": 85.453,
+      "annual_change": -0.098977225
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "تبوك",
+      "price_index": 83.583,
+      "annual_change": -0.081838454
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "المملكة",
+      "price_index": 87.477,
+      "annual_change": -0.086754988
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "عسير",
+      "price_index": 85.544,
+      "annual_change": 0.007466729
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "تبوك",
+      "price_index": 86.983,
+      "annual_change": -0.087626
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "الجوف",
+      "price_index": 83.637,
+      "annual_change": -0.033511677
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "القصيم",
+      "price_index": 81.401,
+      "annual_change": -0.006602231
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "جازان",
+      "price_index": 92.755,
+      "annual_change": -0.007288411
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "نجران",
+      "price_index": 85.733,
+      "annual_change": -0.006570104
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "الجوف",
+      "price_index": 86.853,
+      "annual_change": -0.020414378
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "الرياض",
+      "price_index": 98.18,
+      "annual_change": -0.005973474
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "جازان",
+      "price_index": 85.387,
+      "annual_change": 0.052860666
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "الجوف",
+      "price_index": 83.996,
+      "annual_change": 0.008222204
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "المملكة",
+      "price_index": 82.687,
+      "annual_change": 0.006757415
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "عسير",
+      "price_index": 86.45,
+      "annual_change": -0.005636071
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "المملكة",
+      "price_index": 81.662,
+      "annual_change": 0.004267355
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 79.257,
+      "annual_change": -0.026123392
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "المملكة",
+      "price_index": 80.977,
+      "annual_change": 0.0068385
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "تبوك",
+      "price_index": 91.033,
+      "annual_change": -0.07213332
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 79.94,
+      "annual_change": 0.002106002
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.613,
+      "annual_change": -0.005483592
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "القصيم",
+      "price_index": 79.379,
+      "annual_change": -0.009990022
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "تبوك",
+      "price_index": 84.947,
+      "annual_change": 0.043536479
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "الجوف",
+      "price_index": 86.537,
+      "annual_change": -0.003638331
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "جازان",
+      "price_index": 87.107,
+      "annual_change": 0.064877751
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "الرياض",
+      "price_index": 79.897,
+      "annual_change": 0.016591808
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 88.387,
+      "annual_change": -0.082265601
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "جازان",
+      "price_index": 88.323,
+      "annual_change": 0.084476259
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "الباحة",
+      "price_index": 81.968,
+      "annual_change": 0.038003217
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "الرياض",
+      "price_index": 79.443,
+      "annual_change": -0.032869508
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "حائل",
+      "price_index": 86.573,
+      "annual_change": 0.026841419
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "الرياض",
+      "price_index": 74.94,
+      "annual_change": -0.034862905
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 88.64,
+      "annual_change": -0.091402975
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "الجوف",
+      "price_index": 81.66,
+      "annual_change": -0.005274506
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "حائل",
+      "price_index": 91.2,
+      "annual_change": 0.063395637
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "تبوك",
+      "price_index": 88.585,
+      "annual_change": 0.058957838
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "الباحة",
+      "price_index": 78.111,
+      "annual_change": 0.01684523
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "الباحة",
+      "price_index": 80.027,
+      "annual_change": -0.053830693
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "المملكة",
+      "price_index": 80.538,
+      "annual_change": 0.005556041
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 82.063,
+      "annual_change": -0.050449533
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "حائل",
+      "price_index": 85.433,
+      "annual_change": -0.039571459
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "حائل",
+      "price_index": 88.909,
+      "annual_change": -0.00278161
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "جازان",
+      "price_index": 88.043,
+      "annual_change": -0.113006246
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "القصيم",
+      "price_index": 79.948,
+      "annual_change": -0.016351489
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "المملكة",
+      "price_index": 84.647,
+      "annual_change": -0.032351361
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 80.067,
+      "annual_change": -0.020227606
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 99.597,
+      "annual_change": -0.02544106
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "القصيم",
+      "price_index": 93.047,
+      "annual_change": -0.088694749
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "الباحة",
+      "price_index": 78.9,
+      "annual_change": -0.001139385
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 97.557,
+      "annual_change": -0.073242327
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "نجران",
+      "price_index": 96.127,
+      "annual_change": -0.050062751
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 84.117,
+      "annual_change": -3.566333809e-05
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "نجران",
+      "price_index": 84.995,
+      "annual_change": -0.009185969
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "القصيم",
+      "price_index": 80.18,
+      "annual_change": 0.014551436
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "جازان",
+      "price_index": 92.133,
+      "annual_change": -0.071024532
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 92.59,
+      "annual_change": -0.011814679
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 82.48,
+      "annual_change": -0.03877306
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "عسير",
+      "price_index": 86.193,
+      "annual_change": -0.016701461
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "حائل",
+      "price_index": 88.598,
+      "annual_change": -0.002476975
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "القصيم",
+      "price_index": 82.083,
+      "annual_change": 0.026704858
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "نجران",
+      "price_index": 85.48,
+      "annual_change": -0.011826179
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "جازان",
+      "price_index": 94.987,
+      "annual_change": -0.015648155
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "حائل",
+      "price_index": 90.283,
+      "annual_change": 0.039085249
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 92.927,
+      "annual_change": 0.001800345
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "عسير",
+      "price_index": 86.762,
+      "annual_change": 0.003771577
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 82.677,
+      "annual_change": -0.05042094
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "نجران",
+      "price_index": 87.69,
+      "annual_change": -0.027611444
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "الرياض",
+      "price_index": 95.68,
+      "annual_change": -0.061288962
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "عسير",
+      "price_index": 86.034,
+      "annual_change": 0.009385926
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "الباحة",
+      "price_index": 78.967,
+      "annual_change": -0.002349879
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 84.181,
+      "annual_change": -0.022435637
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "الجوف",
+      "price_index": 86.7,
+      "annual_change": 0.001767826
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "القصيم",
+      "price_index": 79.03,
+      "annual_change": 0.013426003
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "تبوك",
+      "price_index": 87.618,
+      "annual_change": 0.04494985
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "حائل",
+      "price_index": 89.36,
+      "annual_change": -0.072162808
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "المملكة",
+      "price_index": 80.427,
+      "annual_change": -0.037989067
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "المملكة",
+      "price_index": 82.31,
+      "annual_change": -0.03076905
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "حائل",
+      "price_index": 88.382,
+      "annual_change": -0.040046052
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 90.713,
+      "annual_change": 0.062175802
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "عسير",
+      "price_index": 87.353,
+      "annual_change": -0.063107994
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "الجوف",
+      "price_index": 82.734,
+      "annual_change": -0.003840921
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "جازان",
+      "price_index": 91.898,
+      "annual_change": 0.039675985
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 96.417,
+      "annual_change": -0.020182312
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "القصيم",
+      "price_index": 81.547,
+      "annual_change": -0.050454122
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "المملكة",
+      "price_index": 81.315,
+      "annual_change": 0.00302208
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "المملكة",
+      "price_index": 96.393,
+      "annual_change": -0.045330296
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 83.957,
+      "annual_change": 0.000405133
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "جازان",
+      "price_index": 81.443,
+      "annual_change": 0.007209993
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "الباحة",
+      "price_index": 81.987,
+      "annual_change": 0.043888464
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "حائل",
+      "price_index": 89.288,
+      "annual_change": -0.024324147
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "عسير",
+      "price_index": 86.517,
+      "annual_change": 0.013661234
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 78.857,
+      "annual_change": -0.015112343
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "الجوف",
+      "price_index": 83.633,
+      "annual_change": -0.018472661
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 92.065,
+      "annual_change": -0.000455991
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "تبوك",
+      "price_index": 84.207,
+      "annual_change": -0.022701159
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 92.853,
+      "annual_change": -0.000688787
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "الرياض",
+      "price_index": 95.797,
+      "annual_change": -0.02549261
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 96.31,
+      "annual_change": -0.042291897
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "المملكة",
+      "price_index": 81.879,
+      "annual_change": 0.007233273
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 100.39,
+      "annual_change": 0.018598375
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "الرياض",
+      "price_index": 80.465,
+      "annual_change": 0.017346668
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "تبوك",
+      "price_index": 81.403,
+      "annual_change": -0.033298894
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 82.39,
+      "annual_change": -0.022111972
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 94.06,
+      "annual_change": -0.007177539
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 93.92,
+      "annual_change": -0.070255502
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 82.577,
+      "annual_change": -0.001209526
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "عسير",
+      "price_index": 93.237,
+      "annual_change": -0.067098246
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "نجران",
+      "price_index": 85.572,
+      "annual_change": -0.001877923
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 88.797,
+      "annual_change": -0.00090012
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 92.128,
+      "annual_change": 0.000217136
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "تبوك",
+      "price_index": 87.74,
+      "annual_change": 0.048906741
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "الرياض",
+      "price_index": 77.143,
+      "annual_change": 0.038082166
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "جازان",
+      "price_index": 81.203,
+      "annual_change": -0.052915792
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 92.54,
+      "annual_change": -0.003778622
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 94.637,
+      "annual_change": -0.054735959
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "جازان",
+      "price_index": 92.499,
+      "annual_change": 0.006539859
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "المملكة",
+      "price_index": 81.291,
+      "annual_change": 0.003877644
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 97.97,
+      "annual_change": -0.025397173
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "القصيم",
+      "price_index": 77.953,
+      "annual_change": -0.049272499
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "القصيم",
+      "price_index": 80.146,
+      "annual_change": 0.001411918
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 84.12,
+      "annual_change": -0.097066432
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "الجوف",
+      "price_index": 83.756,
+      "annual_change": 0.011130695
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "حائل",
+      "price_index": 99.427,
+      "annual_change": 0.001178129
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 88.133,
+      "annual_change": -0.038762311
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 84.253,
+      "annual_change": -0.044024372
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 92.005,
+      "annual_change": -0.000857912
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "الباحة",
+      "price_index": 93.687,
+      "annual_change": -0.062004405
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "المملكة",
+      "price_index": 98.057,
+      "annual_change": -0.012050014
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "الجوف",
+      "price_index": 83.182,
+      "annual_change": 0.004213297
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "تبوك",
+      "price_index": 94.783,
+      "annual_change": -0.056819878
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "تبوك",
+      "price_index": 84.587,
+      "annual_change": 0.024837346
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "حائل",
+      "price_index": 90.663,
+      "annual_change": 0.001801105
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "الرياض",
+      "price_index": 79.123,
+      "annual_change": 0.06937424
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 92.917,
+      "annual_change": -0.01508374
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "الباحة",
+      "price_index": 82.063,
+      "annual_change": 0.04008872
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "القصيم",
+      "price_index": 82.86,
+      "annual_change": -0.063443084
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "نجران",
+      "price_index": 86.853,
+      "annual_change": -0.028956989
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "جازان",
+      "price_index": 99.26,
+      "annual_change": -0.048595802
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "تبوك",
+      "price_index": 84.257,
+      "annual_change": 0.002904312
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "القصيم",
+      "price_index": 81.277,
+      "annual_change": 0.030479378
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.772,
+      "annual_change": 0.008261202
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "تبوك",
+      "price_index": 98.11,
+      "annual_change": -0.008358855
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 79.482,
+      "annual_change": 0.004943672
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "الباحة",
+      "price_index": 84.58,
+      "annual_change": -0.077372836
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "حائل",
+      "price_index": 92.29,
+      "annual_change": -0.071781307
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "عسير",
+      "price_index": 94.66,
+      "annual_change": -0.059260805
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "القصيم",
+      "price_index": 87.76,
+      "annual_change": -0.067276012
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "الباحة",
+      "price_index": 78.54,
+      "annual_change": -0.007744495
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "الرياض",
+      "price_index": 77.647,
+      "annual_change": -0.054814364
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "المملكة",
+      "price_index": 84.16,
+      "annual_change": -0.015131125
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "حائل",
+      "price_index": 84.647,
+      "annual_change": -0.08281504
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "الباحة",
+      "price_index": 78.483,
+      "annual_change": 0.019604022
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.882,
+      "annual_change": 0.003320631
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 86.113,
+      "annual_change": -0.010218156
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "المملكة",
+      "price_index": 80.925,
+      "annual_change": 0.004805185
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 92.107,
+      "annual_change": -0.00211263
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 89.013,
+      "annual_change": -0.063287276
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "الرياض",
+      "price_index": 81.793,
+      "annual_change": -0.050243846
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "الجوف",
+      "price_index": 83.473,
+      "annual_change": -0.027200578
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "الرياض",
+      "price_index": 78.593,
+      "annual_change": 0.018796261
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "الرياض",
+      "price_index": 78.826,
+      "annual_change": 0.051854817
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "حائل",
+      "price_index": 89.157,
+      "annual_change": -0.025233696
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "الرياض",
+      "price_index": 83.204,
+      "annual_change": 0.041390791
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "نجران",
+      "price_index": 86.503,
+      "annual_change": -0.013536321
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "عسير",
+      "price_index": 85.11,
+      "annual_change": 8.225326957e-05
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "جازان",
+      "price_index": 86.597,
+      "annual_change": 0.066426117
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "الباحة",
+      "price_index": 76.817,
+      "annual_change": -0.003980603
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "حائل",
+      "price_index": 86.887,
+      "annual_change": 0.016305429
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "جازان",
+      "price_index": 81.8,
+      "annual_change": 0.015984996
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "عسير",
+      "price_index": 86.454,
+      "annual_change": 0.00023139
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 80.626,
+      "annual_change": -0.023626434
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "المملكة",
+      "price_index": 80.443,
+      "annual_change": -0.04966508
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "نجران",
+      "price_index": 84.043,
+      "annual_change": -0.007885635
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "عسير",
+      "price_index": 84.947,
+      "annual_change": -0.020524174
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "عسير",
+      "price_index": 86.29,
+      "annual_change": -0.033706607
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 88.536,
+      "annual_change": -0.023998765
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "المملكة",
+      "price_index": 82.132,
+      "annual_change": 0.014915045
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "عسير",
+      "price_index": 86.067,
+      "annual_change": -0.000464538
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "المملكة",
+      "price_index": 95.787,
+      "annual_change": -0.057465044
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "جازان",
+      "price_index": 90.73,
+      "annual_change": -0.014789558
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "الرياض",
+      "price_index": 98.303,
+      "annual_change": 0.005626426
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "حائل",
+      "price_index": 87.883,
+      "annual_change": 0.027390694
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "تبوك",
+      "price_index": 84.865,
+      "annual_change": 0.00542609
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "نجران",
+      "price_index": 88.427,
+      "annual_change": -0.0274518
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "نجران",
+      "price_index": 83.812,
+      "annual_change": -0.0125243
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "تبوك",
+      "price_index": 84.332,
+      "annual_change": -0.006280563
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 82.937,
+      "annual_change": -0.013558999
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 93.697,
+      "annual_change": -0.009964074
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "الجوف",
+      "price_index": 82.833,
+      "annual_change": 0.011540152
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "الجوف",
+      "price_index": 91.443,
+      "annual_change": -0.048984431
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 82.24,
+      "annual_change": 0.005059517
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "حائل",
+      "price_index": 91.465,
+      "annual_change": 0.013092166
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "حائل",
+      "price_index": 92.069,
+      "annual_change": 0.009528509
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "عسير",
+      "price_index": 86.583,
+      "annual_change": 0.003395527
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "عسير",
+      "price_index": 86.771,
+      "annual_change": 0.002935839
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "المملكة",
+      "price_index": 80.833,
+      "annual_change": 0.004848153
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "تبوك",
+      "price_index": 86.163,
+      "annual_change": -0.112179289
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "الرياض",
+      "price_index": 79.663,
+      "annual_change": 0.010618324
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "الجوف",
+      "price_index": 96.153,
+      "annual_change": -0.042329412
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "المملكة",
+      "price_index": 99.17,
+      "annual_change": 0.010392257
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "الجوف",
+      "price_index": 83.743,
+      "annual_change": 0.003306696
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 100.037,
+      "annual_change": 0.054719706
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "الباحة",
+      "price_index": 78.99,
+      "annual_change": -0.017451768
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "حائل",
+      "price_index": 96.31,
+      "annual_change": -0.027102926
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 94.64,
+      "annual_change": -0.024128686
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "القصيم",
+      "price_index": 80.321,
+      "annual_change": -0.015360286
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "حائل",
+      "price_index": 89.138,
+      "annual_change": -0.001679957
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "الجوف",
+      "price_index": 83.053,
+      "annual_change": -0.006982556
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 92.684,
+      "annual_change": -0.002614956
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "الجوف",
+      "price_index": 82.093,
+      "annual_change": -0.016532292
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "المملكة",
+      "price_index": 84.943,
+      "annual_change": -0.086074261
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "جازان",
+      "price_index": 94.974,
+      "annual_change": 0.045830947
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "الجوف",
+      "price_index": 82.249,
+      "annual_change": -0.016548492
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 79.233,
+      "annual_change": -0.019842399
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "تبوك",
+      "price_index": 80.867,
+      "annual_change": -0.032309404
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "عسير",
+      "price_index": 86.436,
+      "annual_change": 0.010427382
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "القصيم",
+      "price_index": 78.137,
+      "annual_change": -0.041816376
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "الباحة",
+      "price_index": 77.02,
+      "annual_change": -0.001374374
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "عسير",
+      "price_index": 86.642,
+      "annual_change": -0.001383094
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.532,
+      "annual_change": 0.01123707
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 80.228,
+      "annual_change": -0.026241049
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 79.682,
+      "annual_change": 0.00799494
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 85.457,
+      "annual_change": 0.015157815
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "حائل",
+      "price_index": 96.91,
+      "annual_change": -0.066287696
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "الرياض",
+      "price_index": 83.239,
+      "annual_change": 0.000420653
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "الرياض",
+      "price_index": 82.008,
+      "annual_change": 0.019176039
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "القصيم",
+      "price_index": 81.574,
+      "annual_change": 0.02765215
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.952,
+      "annual_change": 0.004424508
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 100.523,
+      "annual_change": 0.009642136
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 85.64,
+      "annual_change": -0.011439323
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "نجران",
+      "price_index": 92.407,
+      "annual_change": -0.059729133
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 84.89,
+      "annual_change": -0.04054161
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "تبوك",
+      "price_index": 84.407,
+      "annual_change": 0.043775582
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 80.003,
+      "annual_change": 0.008712427
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "الجوف",
+      "price_index": 85.207,
+      "annual_change": -0.0172203
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "القصيم",
+      "price_index": 88.283,
+      "annual_change": -0.051199931
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "الجوف",
+      "price_index": 83.467,
+      "annual_change": -0.03274889
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "تبوك",
+      "price_index": 82.537,
+      "annual_change": -0.006499994
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 92.7,
+      "annual_change": -0.005503524
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "الجوف",
+      "price_index": 83.793,
+      "annual_change": 0.006232437
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "الرياض",
+      "price_index": 81.842,
+      "annual_change": 0.027352723
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 94.47,
+      "annual_change": -0.016419045
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "المملكة",
+      "price_index": 81.295,
+      "annual_change": 0.008622829
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 85.807,
+      "annual_change": -0.032179111
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "نجران",
+      "price_index": 83.499,
+      "annual_change": -0.003734549
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "القصيم",
+      "price_index": 82.139,
+      "annual_change": 0.023998305
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "الرياض",
+      "price_index": 83.106,
+      "annual_change": 0.013388938
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "نجران",
+      "price_index": 86.3,
+      "annual_change": -0.024053739
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 92.108,
+      "annual_change": -0.006214665
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "عسير",
+      "price_index": 86.762,
+      "annual_change": 0.008461771
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 92.891,
+      "annual_change": 0.003250891
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "الباحة",
+      "price_index": 81.617,
+      "annual_change": 0.032642939
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "حائل",
+      "price_index": 99.477,
+      "annual_change": 0.016004494
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "الباحة",
+      "price_index": 80.393,
+      "annual_change": -0.092148205
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "عسير",
+      "price_index": 85.103,
+      "annual_change": -0.015581261
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "تبوك",
+      "price_index": 83.567,
+      "annual_change": -0.018970921
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "الرياض",
+      "price_index": 80.497,
+      "annual_change": -0.031824688
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "الباحة",
+      "price_index": 93.307,
+      "annual_change": -0.065808971
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "حائل",
+      "price_index": 85.533,
+      "annual_change": -0.037971409
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "الجوف",
+      "price_index": 86.293,
+      "annual_change": -0.000231715
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 92.302,
+      "annual_change": -0.004701417
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "تبوك",
+      "price_index": 100.493,
+      "annual_change": 0.036085078
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "حائل",
+      "price_index": 91.514,
+      "annual_change": 0.026828092
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "نجران",
+      "price_index": 91.77,
+      "annual_change": -0.023276605
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "حائل",
+      "price_index": 86.485,
+      "annual_change": -0.02976284
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "المملكة",
+      "price_index": 82.506,
+      "annual_change": 0.010335284
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "الجوف",
+      "price_index": 81.888,
+      "annual_change": -0.022151105
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "تبوك",
+      "price_index": 84.013,
+      "annual_change": -0.000915686
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "جازان",
+      "price_index": 94.813,
+      "annual_change": -0.01298147
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "الباحة",
+      "price_index": 96.81,
+      "annual_change": -0.030736884
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 81.72,
+      "annual_change": -0.027640613
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "القصيم",
+      "price_index": 94.09,
+      "annual_change": -0.055387674
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "المملكة",
+      "price_index": 94.84,
+      "annual_change": -0.043662398
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "الجوف",
+      "price_index": 86.723,
+      "annual_change": -0.014847211
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "الباحة",
+      "price_index": 90.95,
+      "annual_change": -0.060530937
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "الباحة",
+      "price_index": 81.761,
+      "annual_change": -0.003680099
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 91.367,
+      "annual_change": -0.076261248
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "نجران",
+      "price_index": 84.484,
+      "annual_change": -0.006012118
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "حائل",
+      "price_index": 88.818,
+      "annual_change": -0.020350088
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "الجوف",
+      "price_index": 88.663,
+      "annual_change": -0.105408132
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "عسير",
+      "price_index": 90.54,
+      "annual_change": -0.100509652
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "المملكة",
+      "price_index": 80.093,
+      "annual_change": -0.026934759
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "الباحة",
+      "price_index": 80.49,
+      "annual_change": -0.071015547
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 101.44,
+      "annual_change": 0.041050903
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "جازان",
+      "price_index": 85.74,
+      "annual_change": -0.069388818
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 86.505,
+      "annual_change": 0.012595255
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "عسير",
+      "price_index": 86.434,
+      "annual_change": 0.00824711
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "نجران",
+      "price_index": 90.923,
+      "annual_change": -0.047258286
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.104,
+      "annual_change": -0.006236751
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "الباحة",
+      "price_index": 78.734,
+      "annual_change": 0.019619524
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "تبوك",
+      "price_index": 84.107,
+      "annual_change": -0.033063932
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 85.881,
+      "annual_change": -0.013757622
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "الباحة",
+      "price_index": 79.037,
+      "annual_change": -0.012370825
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "نجران",
+      "price_index": 93.957,
+      "annual_change": -0.057479912
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 95.303,
+      "annual_change": -0.063609656
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "القصيم",
+      "price_index": 92.713,
+      "annual_change": -0.077482587
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "الرياض",
+      "price_index": 79.093,
+      "annual_change": 0.051027866
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 78.861,
+      "annual_change": -0.004695013
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 94.34,
+      "annual_change": -0.008408661
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "الرياض",
+      "price_index": 83.143,
+      "annual_change": -0.132091819
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "جازان",
+      "price_index": 89.557,
+      "annual_change": 0.012939274
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 80.785,
+      "annual_change": 0.012647914
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.908,
+      "annual_change": 0.009913198
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "جازان",
+      "price_index": 90.143,
+      "annual_change": -0.043636479
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "جازان",
+      "price_index": 81.1,
+      "annual_change": -0.089817402
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "نجران",
+      "price_index": 84.875,
+      "annual_change": -0.005623572
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 89.02,
+      "annual_change": -0.027603308
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 85.083,
+      "annual_change": -0.04012861
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 88.66,
+      "annual_change": -0.054565618
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "المملكة",
+      "price_index": 90.67,
+      "annual_change": -0.059371531
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "القصيم",
+      "price_index": 82.153,
+      "annual_change": -0.063890155
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "نجران",
+      "price_index": 84.711,
+      "annual_change": -0.010061702
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 83.923,
+      "annual_change": -0.081473617
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "نجران",
+      "price_index": 87.173,
+      "annual_change": -0.028171683
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "نجران",
+      "price_index": 85.783,
+      "annual_change": -0.001675841
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 79.091,
+      "annual_change": -0.002094452
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "القصيم",
+      "price_index": 80.289,
+      "annual_change": -0.013660766
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 86.631,
+      "annual_change": -0.026836666
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "نجران",
+      "price_index": 98.277,
+      "annual_change": -0.014203605
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "القصيم",
+      "price_index": 81.942,
+      "annual_change": 0.022409103
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "عسير",
+      "price_index": 84.963,
+      "annual_change": -0.012827216
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "حائل",
+      "price_index": 85.35,
+      "annual_change": -0.022560696
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "نجران",
+      "price_index": 95.433,
+      "annual_change": -0.040228093
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 93.213,
+      "annual_change": -0.013305811
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "القصيم",
+      "price_index": 80.214,
+      "annual_change": -0.006354751
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "الرياض",
+      "price_index": 82.143,
+      "annual_change": -0.125366015
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 92.063,
+      "annual_change": -0.005154528
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "تبوك",
+      "price_index": 95.337,
+      "annual_change": -0.070155077
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "جازان",
+      "price_index": 90.048,
+      "annual_change": 0.033763073
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 79.05,
+      "annual_change": 0.002396622
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "نجران",
+      "price_index": 84.055,
+      "annual_change": -0.0052545
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 95.14,
+      "annual_change": -0.038601455
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "الرياض",
+      "price_index": 82.15,
+      "annual_change": -0.104632153
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "الباحة",
+      "price_index": 79.984,
+      "annual_change": -0.024204568
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "نجران",
+      "price_index": 90.18,
+      "annual_change": -0.024099906
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "حائل",
+      "price_index": 84.31,
+      "annual_change": -0.056512981
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 80.364,
+      "annual_change": 0.004512331
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "نجران",
+      "price_index": 85.355,
+      "annual_change": -0.00146233
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "الرياض",
+      "price_index": 80.306,
+      "annual_change": 0.014951405
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "الجوف",
+      "price_index": 82.633,
+      "annual_change": -0.00122078
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "الجوف",
+      "price_index": 88.917,
+      "annual_change": -0.107106635
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "جازان",
+      "price_index": 90.812,
+      "annual_change": 0.008484364
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "جازان",
+      "price_index": 90.941,
+      "annual_change": -0.042464253
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "حائل",
+      "price_index": 88.953,
+      "annual_change": 0.006460592
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 92.891,
+      "annual_change": 0.00206041
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "جازان",
+      "price_index": 90.037,
+      "annual_change": -0.052112394
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "المملكة",
+      "price_index": 80.6,
+      "annual_change": -0.002882486
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 88.21,
+      "annual_change": -0.118226256
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "الرياض",
+      "price_index": 93.917,
+      "annual_change": -0.043420249
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 84.917,
+      "annual_change": -0.011224834
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 85.313,
+      "annual_change": -0.041566962
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "الباحة",
+      "price_index": 82.031,
+      "annual_change": 0.005072473
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 98.91,
+      "annual_change": -0.001947469
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 87.079,
+      "annual_change": -0.0193475
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 96.047,
+      "annual_change": -0.035643644
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.826,
+      "annual_change": -0.001001123
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "القصيم",
+      "price_index": 77.983,
+      "annual_change": -0.049648415
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "الباحة",
+      "price_index": 77.124,
+      "annual_change": -0.058200024
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "الجوف",
+      "price_index": 85.807,
+      "annual_change": -0.010562365
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 92.738,
+      "annual_change": -0.001238517
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "جازان",
+      "price_index": 94.256,
+      "annual_change": 0.027346943
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 84.077,
+      "annual_change": -0.048762827
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 95.953,
+      "annual_change": -0.044863627
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "الباحة",
+      "price_index": 78.272,
+      "annual_change": 0.016255518
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "نجران",
+      "price_index": 85.927,
+      "annual_change": -0.010661693
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "الجوف",
+      "price_index": 86.313,
+      "annual_change": -0.056100522
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "المملكة",
+      "price_index": 83.603,
+      "annual_change": -0.015775285
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 98.96,
+      "annual_change": -0.02444795
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "تبوك",
+      "price_index": 84.735,
+      "annual_change": -0.002495674
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q2",
+      "region": "الجوف",
+      "price_index": 92.063,
+      "annual_change": -0.08751846
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "المملكة",
+      "price_index": 82.797,
+      "annual_change": 0.002190859
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "عسير",
+      "price_index": 97.523,
+      "annual_change": -0.012825185
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q4",
+      "region": "الجوف",
+      "price_index": 82.834,
+      "annual_change": 0.002432442
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "القصيم",
+      "price_index": 82.057,
+      "annual_change": -0.070523204
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q1",
+      "region": "المملكة",
+      "price_index": 81.07,
+      "annual_change": 0.011983523
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "تبوك",
+      "price_index": 88.104,
+      "annual_change": 0.031372916
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 98.137,
+      "annual_change": -0.040787802
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "تبوك",
+      "price_index": 85.424,
+      "annual_change": 0.012948821
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q4",
+      "region": "نجران",
+      "price_index": 83.475,
+      "annual_change": -0.006758445
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "حائل",
+      "price_index": 87.32,
+      "annual_change": -0.098957796
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "جازان",
+      "price_index": 89.103,
+      "annual_change": -0.060223809
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 85.403,
+      "annual_change": 0.006043115
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "حائل",
+      "price_index": 89.123,
+      "annual_change": 0.029454911
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "الرياض",
+      "price_index": 74.313,
+      "annual_change": -0.091450369
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 92.412,
+      "annual_change": -0.005156581
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "الجوف",
+      "price_index": 83.274,
+      "annual_change": 0.019764879
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "الباحة",
+      "price_index": 86.643,
+      "annual_change": -0.071420151
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "عسير",
+      "price_index": 85.727,
+      "annual_change": 0.009776553
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "جازان",
+      "price_index": 92.57,
+      "annual_change": 0.04808487
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "الباحة",
+      "price_index": 91.673,
+      "annual_change": -0.086531084
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "عسير",
+      "price_index": 85.351,
+      "annual_change": 0.006046819
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q4",
+      "region": "جازان",
+      "price_index": 88.391,
+      "annual_change": -0.013019641
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "الباحة",
+      "price_index": 76.974,
+      "annual_change": -0.037632527
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "عسير",
+      "price_index": 86.94,
+      "annual_change": -0.039761431
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "نجران",
+      "price_index": 89.7,
+      "annual_change": -0.022556391
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "جازان",
+      "price_index": 92.092,
+      "annual_change": 0.021621202
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q1",
+      "region": "القصيم",
+      "price_index": 97.98,
+      "annual_change": 0.002014665
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q1",
+      "region": "الرياض",
+      "price_index": 80.635,
+      "annual_change": 0.00409683
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "الرياض",
+      "price_index": 91.75,
+      "annual_change": -0.054484372
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 86.423,
+      "annual_change": -0.026362336
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "القصيم",
+      "price_index": 85.88,
+      "annual_change": -0.07370056
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "عسير",
+      "price_index": 85.107,
+      "annual_change": -0.017047226
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "الباحة",
+      "price_index": 81.89,
+      "annual_change": -0.001183114
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "عسير",
+      "price_index": 89.3,
+      "annual_change": -0.084318571
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "جازان",
+      "price_index": 80.86,
+      "annual_change": -0.081585135
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "الرياض",
+      "price_index": 73.99,
+      "annual_change": -0.080835311
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 86.84,
+      "annual_change": -0.015531119
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "تبوك",
+      "price_index": 83.849,
+      "annual_change": -0.020135091
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.611,
+      "annual_change": 0.003418047
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q3",
+      "region": "نجران",
+      "price_index": 85.932,
+      "annual_change": 0.001771975
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 78.817,
+      "annual_change": 0.001983194
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "الرياض",
+      "price_index": 83.383,
+      "annual_change": 0.018828963
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 84.653,
+      "annual_change": -0.003108918
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q1",
+      "region": "عسير",
+      "price_index": 85.234,
+      "annual_change": 0.000633952
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "الجوف",
+      "price_index": 88.03,
+      "annual_change": -0.043806958
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "المملكة",
+      "price_index": 82.516,
+      "annual_change": 0.007779773
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "جازان",
+      "price_index": 88.413,
+      "annual_change": 0.03543865
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 81.928,
+      "annual_change": 0.001907743
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "تبوك",
+      "price_index": 82.573,
+      "annual_change": -0.018238672
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q2",
+      "region": "القصيم",
+      "price_index": 80.69,
+      "annual_change": -0.016970627
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q2",
+      "region": "نجران",
+      "price_index": 89.443,
+      "annual_change": -0.026237575
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 86.063,
+      "annual_change": 0.008791157
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 92.76,
+      "annual_change": -0.013820965
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 84.053,
+      "annual_change": -0.012105826
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "تبوك",
+      "price_index": 83.077,
+      "annual_change": -0.006053863
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q4",
+      "region": "الرياض",
+      "price_index": 86.12,
+      "annual_change": -0.099916388
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 79.772,
+      "annual_change": 0.012116675
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q2",
+      "region": "الباحة",
+      "price_index": 77.219,
+      "annual_change": -0.055552158
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q1",
+      "region": "الباحة",
+      "price_index": 80.397,
+      "annual_change": -0.116030786
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "نجران",
+      "price_index": 84.499,
+      "annual_change": -0.016675976
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 80.837,
+      "annual_change": -0.03716188
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "نجران",
+      "price_index": 91.853,
+      "annual_change": -0.044462014
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "عسير",
+      "price_index": 86.727,
+      "annual_change": 0.006195399
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 93.163,
+      "annual_change": -0.071989242
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q4",
+      "region": "حائل",
+      "price_index": 85.763,
+      "annual_change": 0.004838899
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q3",
+      "region": "الباحة",
+      "price_index": 79.153,
+      "annual_change": -0.016610759
+    },
+    {
+      "year": 2015.0,
+      "period": "2015 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 95.027,
+      "annual_change": -0.026093284
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 85.429,
+      "annual_change": -0.007285953
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q2",
+      "region": "عسير",
+      "price_index": 84.91,
+      "annual_change": -0.000435566
+    },
+    {
+      "year": 2017.0,
+      "period": "2017 / Q3",
+      "region": "المملكة",
+      "price_index": 84.923,
+      "annual_change": -0.063383699
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q3",
+      "region": "نجران",
+      "price_index": 85.78,
+      "annual_change": -0.015979718
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q2",
+      "region": "عسير",
+      "price_index": 87.657,
+      "annual_change": -0.073980562
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "الجوف",
+      "price_index": 86.547,
+      "annual_change": -0.026654071
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q1",
+      "region": "المملكة",
+      "price_index": 83.013,
+      "annual_change": 0.006145008
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 89.133,
+      "annual_change": 0.035671543
+    },
+    {
+      "year": 2020.0,
+      "period": "2020 / Q4",
+      "region": "عسير",
+      "price_index": 84.897,
+      "annual_change": -0.002502644
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "حائل",
+      "price_index": 95.053,
+      "annual_change": -0.044472592
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q1",
+      "region": "القصيم",
+      "price_index": 88.473,
+      "annual_change": -0.097030006
+    },
+    {
+      "year": 2021.0,
+      "period": "2021 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 86.056,
+      "annual_change": -0.028011204
+    },
+    {
+      "year": 2018.0,
+      "period": "2018 / Q2",
+      "region": "حائل",
+      "price_index": 85.54,
+      "annual_change": 0.010549695
+    },
+    {
+      "year": 2016.0,
+      "period": "2016 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 91.687,
+      "annual_change": -0.023775554
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q4",
+      "region": "القصيم",
+      "price_index": 80.033,
+      "annual_change": 0.024265073
+    },
+    {
+      "year": 2019.0,
+      "period": "2019 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 81.383,
+      "annual_change": -0.032502348
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "نجران",
+      "price_index": 83.426,
+      "annual_change": -0.007483196
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q1",
+      "region": "القصيم",
+      "price_index": 80.28,
+      "annual_change": -0.022632367
+    },
+    {
+      "year": 2022.0,
+      "period": "2022 / Q3",
+      "region": "الجوف",
+      "price_index": 83.311,
+      "annual_change": 0.018621314
+    },
+    {
+      "year": 2023.0,
+      "period": "2023 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 92.039,
+      "annual_change": -0.000260691
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "القصيم",
+      "price_index": 82.657,
+      "annual_change": 0.024377246
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "الرياض",
+      "price_index": 84.101,
+      "annual_change": 0.011972661
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "المملكة",
+      "price_index": 83.943,
+      "annual_change": 0.017293616
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "جازان",
+      "price_index": 92.139,
+      "annual_change": 0.007324886
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 81.585,
+      "annual_change": 0.023882433
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 83.423,
+      "annual_change": 0.018819765
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "الجوف",
+      "price_index": 83.932,
+      "annual_change": 0.00165885
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "نجران",
+      "price_index": 89.053,
+      "annual_change": 0.066311441
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 94.096,
+      "annual_change": 0.088935436
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "الباحة",
+      "price_index": 81.405,
+      "annual_change": 0.033924353
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "عسير",
+      "price_index": 87.16,
+      "annual_change": 0.004587262
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "تبوك",
+      "price_index": 90.441,
+      "annual_change": 0.032219407
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 92.655,
+      "annual_change": 0.005720302
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q2",
+      "region": "حائل",
+      "price_index": 88.12,
+      "annual_change": -0.005395156
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "جازان",
+      "price_index": 100.24,
+      "annual_change": -0.013
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 92.05,
+      "annual_change": -0.083
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 98.55,
+      "annual_change": -0.014
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "عسير",
+      "price_index": 92.37,
+      "annual_change": -0.093
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "تبوك",
+      "price_index": 100.14,
+      "annual_change": -0.034
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "الرياض",
+      "price_index": 109.85,
+      "annual_change": 0.102
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "القصيم",
+      "price_index": 97.61,
+      "annual_change": -0.03
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "الباحة",
+      "price_index": 79.73,
+      "annual_change": -0.143
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "نجران",
+      "price_index": 97.78,
+      "annual_change": -0.007
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "حائل",
+      "price_index": 101.12,
+      "annual_change": 0.05
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 99.6,
+      "annual_change": -0.012
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "المملكة",
+      "price_index": 102.56,
+      "annual_change": 0.026
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "الجوف",
+      "price_index": 98.05,
+      "annual_change": 0.008
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 101.73,
+      "annual_change": 0.017
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "مكة المكرمة",
+      "price_index": 98.23,
+      "annual_change": -0.006
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "تبوك",
+      "price_index": 102.22,
+      "annual_change": 0.011
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "حائل",
+      "price_index": 103.01,
+      "annual_change": 0.007
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "الباحة",
+      "price_index": 83.09,
+      "annual_change": -0.167
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "الجوف",
+      "price_index": 93.48,
+      "annual_change": -0.041
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "عسير",
+      "price_index": 88.55,
+      "annual_change": -0.073
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "الحدود الشمالية",
+      "price_index": 101.26,
+      "annual_change": -0.012
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "المدينة المنوره",
+      "price_index": 98.02,
+      "annual_change": 0.008
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "الرياض",
+      "price_index": 113.33,
+      "annual_change": 0.102
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "المملكة",
+      "price_index": 104.18,
+      "annual_change": 0.036
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "القصيم",
+      "price_index": 95.62,
+      "annual_change": -0.037
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "نجران",
+      "price_index": 102.78,
+      "annual_change": 0.046
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "جازان",
+      "price_index": 99.31,
+      "annual_change": -0.016
+    },
+    {
+      "year": 2024.0,
+      "period": "2024 / Q4",
+      "region": "المنطقة الشرقية",
+      "price_index": 93.89,
+      "annual_change": -0.046
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "نجران",
+      "price_index": 102.06,
+      "annual_change": 0.055538318
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "الرياض",
+      "price_index": 114.89,
+      "annual_change": 0.106626854
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "عسير",
+      "price_index": 87.52,
+      "annual_change": -0.043706294
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "جازان",
+      "price_index": 101.71,
+      "annual_change": -0.019568151
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "تبوك",
+      "price_index": 100.48,
+      "annual_change": 0.01167942
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "المملكة",
+      "price_index": 104.93,
+      "annual_change": 0.043145442
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "مكة المكرمة",
+      "price_index": 100.08,
+      "annual_change": 0.015216068
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "المدينة المنوره",
+      "price_index": 98.49,
+      "annual_change": -0.014311449
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "القصيم",
+      "price_index": 96.86,
+      "annual_change": 0.000619835
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "الجوف",
+      "price_index": 96.98,
+      "annual_change": 0.081883088
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "الحدود الشمالية",
+      "price_index": 107.05,
+      "annual_change": 0.087022746
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "المنطقة الشرقية",
+      "price_index": 91.45,
+      "annual_change": -0.055170989
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "حائل",
+      "price_index": 103.65,
+      "annual_change": 0.041185334
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q1",
+      "region": "الباحة",
+      "price_index": 83.86,
+      "annual_change": 0.021312873
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "المنطقة الشرقية",
+      "price_index": 98.17,
+      "annual_change": 0.042366
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "الجوف",
+      "price_index": 96.93,
+      "annual_change": -0.007068
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "حائل",
+      "price_index": 102.65,
+      "annual_change": 0.02866
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "عسير",
+      "price_index": 89.04,
+      "annual_change": -0.038653
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "المدينة المنوره",
+      "price_index": 96.03,
+      "annual_change": -0.032346
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "الحدود الشمالية",
+      "price_index": 99.29,
+      "annual_change": -0.01312
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "جازان",
+      "price_index": 99.18,
+      "annual_change": -0.028314
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "القصيم",
+      "price_index": 97.48,
+      "annual_change": 0.011413
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "مكة المكرمة",
+      "price_index": 102.07,
+      "annual_change": 0.039198
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "تبوك",
+      "price_index": 104.4,
+      "annual_change": 0.046931
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "المملكة",
+      "price_index": 105.0,
+      "annual_change": 0.031536
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "نجران",
+      "price_index": 100.61,
+      "annual_change": 0.004092
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "الرياض",
+      "price_index": 111.35,
+      "annual_change": 0.035525
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q2",
+      "region": "الباحة",
+      "price_index": 80.16,
+      "annual_change": -0.016562
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "القصيم",
+      "price_index": 92.66,
+      "annual_change": -0.050712
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "نجران",
+      "price_index": 101.39,
+      "annual_change": 0.03692
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "الجوف",
+      "price_index": 93.63,
+      "annual_change": -0.045079
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "عسير",
+      "price_index": 86.53,
+      "annual_change": -0.063224
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "المدينة المنوره",
+      "price_index": 91.61,
+      "annual_change": -0.080221
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "الباحة",
+      "price_index": 78.62,
+      "annual_change": -0.013922
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "جازان",
+      "price_index": 100.71,
+      "annual_change": 0.004689
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "المنطقة الشرقية",
+      "price_index": 97.62,
+      "annual_change": 0.060511
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "حائل",
+      "price_index": 93.69,
+      "annual_change": -0.073477
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "مكة المكرمة",
+      "price_index": 100.43,
+      "annual_change": 0.019077
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "الحدود الشمالية",
+      "price_index": 93.94,
+      "annual_change": -0.076575
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "المملكة",
+      "price_index": 103.88,
+      "annual_change": 0.012871
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "تبوك",
+      "price_index": 103.53,
+      "annual_change": 0.033853
+    },
+    {
+      "year": 2025.0,
+      "period": "2025 / Q3",
+      "region": "الرياض",
+      "price_index": 110.91,
+      "annual_change": 0.00965
+    }
+  ],
+  "summary": {
+    "total_transactions": 945861,
+    "total_value_billion": 645.6,
+    "avg_ppsm": 1788.0,
+    "years_covered": "2020 - 2025",
+    "regions_count": 13,
+    "cities_count": 165
+  }
+}
